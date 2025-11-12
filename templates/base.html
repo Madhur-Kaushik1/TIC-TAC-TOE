@@ -1,0 +1,41 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="{% static "style.css" %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <div class = 'main_div'>
+
+    <div class='up_div'>
+        <div>
+        <button class='box1'></button>
+        <button class='box2'></button>
+        <button class='box3'></button>
+        </div>
+
+        <div>
+        <button class='box4'></button>
+        <button class='box5'></button>
+        <button class='box6'></button>
+        </div>
+
+        <div>
+        <button class='box7'></button>
+        <button class='box8'></button>
+        <button class='box9'></button>
+        </div>
+
+    </div>
+</div>
+
+<div id='do'><a class='reset'>Reset</a></div>
+
+    <script src="{% static 'script.js' %}"></script>
+</body>
+</html>

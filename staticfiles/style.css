@@ -1,0 +1,112 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  height: 100vh;
+  width: 100vw;
+  background-color: black;
+}
+
+.main_div {
+  height: 90%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.up_div {
+  flex-direction: column;
+}
+
+.main_div div {
+  display: inline-flex;
+  gap: 0.3rem;
+}
+
+#do{
+width: 100vw; 
+display:flex; 
+align-items: center;
+justify-content: center;
+}
+
+button{
+  height: 10rem;
+  width: 10rem;
+  background-color: #8fabd4;
+  border-radius: 5rem;
+  color: #f4bb11;
+  font-weight: 500;
+  border: none;
+  font-size: 7rem;
+}
+
+.reset{
+  color: #f4bb11;
+  font-size: 3rem;
+  font-weight: 500;
+}
+
+.reset:hover {
+  text-shadow: 0 0 1rem white;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+button:hover {
+  box-shadow: 0 0 1rem white;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+@media (max-width: 500px) {
+  .main_div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .up_div {
+    gap: 0.5rem;
+  }
+
+  .up_div div {
+    gap: 0.5rem;
+  }
+
+  button {
+    height: 5rem;
+    width: 5rem;
+    font-size: 3.5rem;
+  }
+}
+
+@media (max-width: 260px) {
+  .main_div {
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    width: 100vw;
+  }
+
+  .up_div {
+    gap: 0.3rem;
+  }
+
+  .up_div div {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+  }
+
+  button {
+    height: 3.5rem;
+    width: 3.5rem;
+    border-radius: 50%;
+    font-size: 2rem;
+  }
+}
